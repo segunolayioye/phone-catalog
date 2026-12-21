@@ -2,6 +2,8 @@
 
 A Vue 3 catalogue that reads device records from a public demo REST API. Each device can have different specifications. The list shows common fields, while the detail page renders the properties returned for that device.
 
+[Browse the live inventory](https://phone-catalog-one.vercel.app/)
+
 ## Explore the catalogue
 
 Open the inventory and choose **View Details** on two different devices. Compare their specification lists. A device without extra fields shows an empty state.
